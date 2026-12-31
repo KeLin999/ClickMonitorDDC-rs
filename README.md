@@ -33,8 +33,6 @@
 
 ## 技术说明
 
-- Rust + eframe/egui 实现，单文件约 3 MB，常驻内存约 60–100 MB，空闲 CPU 0%
+- Rust + eframe/egui 实现，单文件约 3 MB；内存占用分忙/闲两种状态（以任务管理器"内存"列显示为准）：托盘空闲时约 1.5 MB，打开面板或调节亮度等活动期间约 78 MB；空闲 CPU 0%
 - 不常驻任何全局钩子；DDC 轮询在后台线程进行，全屏游戏/视频时自动跳过 I2C 访问
 - 崩溃时弹系统通知并写入 `ClickMonitorDDC.crash.log`；排障可开操作日志生成 `ClickMonitorDDC.log`
-
-> 本项目由 [WorkBuddy](https://www.workbuddy.cn) AI 助手（GLM 模型）辅助开发，本仓库仅发布便携版成品，暂不含源码。
